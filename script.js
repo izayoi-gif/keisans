@@ -76,10 +76,10 @@ submitButton.addEventListener("click", () => {
 
     if (isCorrect) {
       correctCount++;
-      feedbackFields[index].textContent = "正解です！";
+      feedbackFields[index].textContent = "◯";
       feedbackFields[index].classList.add("correct-text");
     } else {
-      feedbackFields[index].textContent = `不正解です。正解：${questions[index].answer}`;
+      feedbackFields[index].textContent = `☓　正解：${questions[index].answer}`;
       feedbackFields[index].classList.remove("correct-text");
     }
   });
